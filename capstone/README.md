@@ -1,4 +1,4 @@
-# 📊 Analys project
+# 📊 Analysis of the project
 **Author:** Monica kandoni | **Course:** Data Analytics Foundation (CompTIA Data+) | **Status:** 🟡 In Progress
 
 ## 📑 Table of Contents
