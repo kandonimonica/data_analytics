@@ -11,11 +11,11 @@
 7. [Executive Recommendations](#7-executive-recommendations)
 
 ## 1. Project Overview & Business Problem
-*(3 to 4 sentences: the business scenario, the decision-maker, and the decision this analysis informs.)*
+Superstore is a retail business that sells different products across several regions in the United States. Although the company generates sales, not all products and regions are equally profitable. Some products may generate high sales but low profits, while discounts may reduce overall profitability. The purpose of this project is to analyze sales data using Python to identify profitable products, compare regional performance, and understand how discounts affect profits. This analysis will help the company make better business decisions and improve profitability.
 
 ## 2. Dataset Description & Governance
-* **Source:** [Dataset name and link]
-* **Dimensions:** [X rows x Y columns]
+* **Source:** [https://www.kaggle.com/datasets/vivek468/superstore-dataset-final]
+* **Dimensions:** [9994 rows x 21 columns]
 * **Cleaning & Privacy Notes:** *(missing-value handling, date formats, and confirmation that no PII is exposed)*
 
 ## 3. Key Business Questions
