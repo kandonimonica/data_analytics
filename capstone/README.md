@@ -19,9 +19,9 @@ Superstore is a retail business that sells different products across several reg
 * **Cleaning & Privacy Notes:** *(missing-value handling, date formats, and confirmation that no PII is exposed)*
 
 ## 3. Key Business Questions
-1. **Group comparison:** How does [metric] compare across [segment A vs. segment B]?
-2. **Relationship:** What is the relationship between [variable X] and [variable Y]?
-3. **Trend / driver:** How does [outcome] change over [time / category]?
+1. **Group comparison: **Which product sub-categories and regions have the lowest total profits?
+2. **Relationship: ** What is the relationship between discounts and profit?
+3. **Trend / driver:** How does profitability change across customer segments and product sub-categories?
 
 ## 4. Capstone Progress Tracker
 - [x] **Session 101:** GitHub repository, README.md, and Google Colab set up
