@@ -4,7 +4,7 @@
 ## 📑 Table of Contents
 1. [Project Overview & Business Problem](> A fictitious US office-supply, furniture and technology retailer grew annual sales from about $484,000 in 2014 to $733,000 in 2017, yet kept only about 12.5 cents of profit per sales dollar over the four years. Losses are concentrated in certain places: order lines discounted more than 20% lost about $135,000 in total, and Furniture earned a 2.5% margin compared with about 17% for the other two categories. Leadership needs to know **where discounting and product mix are eroding profit, and what pricing or discount policy changes would improve margin without giving up too much revenue.**)
 2. [Dataset Description & Governance](#2-dataset-description--governance)
-3. [Key Business Questions](#3-key-business-questions)
+3. [Key Business Questions](Which sub-categories, regions, and customer segments account for the largest losses? (Tables, Bookcases and Supplies lose money overall.))
 4. [Capstone Progress Tracker](#4-capstone-progress-tracker)
 5. [Tools & Technologies Used](#5-tools--technologies-used)
 6. [Key Findings & Visuals](#6-key-findings--visuals)
