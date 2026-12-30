@@ -29,8 +29,8 @@ Superstore is a retail business that sells different products across several reg
 
 ## 4. Capstone Progress Tracker
 - [x] **Session 101:** GitHub repository, README.md, and Google Colab set up
-- [ ] **Sessions 5 to 7:** Dataset chosen, business questions, cleaning and EDA notebook
-- [ ] **Sessions 8 to 10:** Descriptive statistics and hypothesis tests
+- [x] **Sessions 5 to 7:** Dataset chosen, business questions, cleaning and EDA notebook
+- [x] **Sessions 8 to 10:** Descriptive statistics and hypothesis tests
 - [ ] **Sessions 13 to 15:** Charts, segmentation, and BI dashboard link
 - [ ] **Sessions 17 to 18:** Executive recommendations and final polish
 
