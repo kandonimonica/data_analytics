@@ -18,7 +18,8 @@ Superstore is a retail business that sells different products across several reg
 ## 2. Dataset Description & Governance
 * **Source:** [https://www.kaggle.com/datasets/vivek468/superstore-dataset-final]
 * **Dimensions:** [9994 rows x 21 columns]
-* **Cleaning & Privacy Notes:** *(missing-value handling, date formats, and confirmation that no PII is exposed)*
+* **Cleaning Notes:** No missing values. Order and ship dates were converted from text to real dates, and ZIP codes were stored as text to restore leading zeros. One repeated order line was kept because it does not affect the results. All 9,994 rows were used.
+* **Privacy Notes:** No real personal information (PII) is exposed. The company is fictitious, and the customer name column was removed before analysis.
 
 ## 3. Key Business Questions
 **Overall question:** Which sub-categories, regions, and customer segments account for the largest losses? (Tables, Bookcases and Supplies lose money overall.)
@@ -32,7 +33,12 @@ Superstore is a retail business that sells different products across several reg
 - [x] **Sessions 5 to 7:** Dataset chosen, business questions, cleaning and EDA notebook
 - [x] **Sessions 8 to 10:** Descriptive statistics and hypothesis tests
 - [ ] **Sessions 13 to 15:** Charts, segmentation, and BI dashboard link
+  - [x] Charts
+  - [x] Customer segmentation (K-Means clustering)
+  - [ ] BI dashboard link
 - [ ] **Sessions 17 to 18:** Executive recommendations and final polish
+  - [x] Draft recommendations (in the notebook, Step 11)
+  - [ ] Final recommendations in Section 7
 
 ## 5. Tools & Technologies Used
 * **Python (Google Colab):** pandas, numpy, seaborn, matplotlib, scipy, scikit-learn
@@ -73,9 +79,36 @@ Full analysis: [EDA_Capstone_Tutorial_Worksheet.ipynb](EDA_Capstone_Tutorial_Wor
 
 ![Profit at discounts of 20% or less, compared with more than 20%](figures/09_losses_and_deep_discounts.png)
 
+### Hypothesis tests: could these patterns be luck?
+
+| Test | Question | Result |
+|---|---|---|
+| Welch's t-test | Do discounts above 20% have a different average margin? | **Yes.** 26.7% vs. -78.4% per order line (p < 0.001) |
+| ANOVA | Does margin differ by sub-category? | **Yes.** Product explains about 21% of the differences (p < 0.001) |
+| ANOVA | Does margin differ by customer segment? | **Not clearly** (p = 0.055). A second test gave p = 0.008, but segment explains only about 0.1% of the differences |
+| Chi-square | Is region related to deep discounts? | **Yes.** Central has about twice as many deep-discount lines as expected (p < 0.001) |
+
+*These are averages of each order line's own margin, so they differ from the overall margins above, which divide total profit by total sales.*
+
+![Hypothesis test results](figures/12_hypothesis_tests.png)
+
+### Customer groups found with clustering
+K-Means grouped the 793 customers by total sales and average discount.
+
+| Group | Customers | Average sales | Average discount | Average profit |
+|---|---|---|---|---|
+| Big spenders | 110 | $7,953 | 13.7% | $1,253 |
+| Steady regulars | 411 | $2,118 | 10.2% | $345 |
+| Discount-heavy | 272 | $2,029 | 25.0% | $25 |
+
+* **Steady regulars and discount-heavy customers spend about the same, but the discount-heavy group brings in almost no profit.** It is 34% of customers and 2.4% of profit.
+
+![Customer groups and average profit per customer](figures/14_customer_groups.png)
+
 ### Limits
 * The company is fictitious, so these findings demonstrate the method and are not facts about a real retailer.
-* Discounts and losses happen together, but this analysis does not prove that discounts cause the losses.
+* Discounts and losses happen together, but this analysis does not prove that discounts cause the losses. The hypothesis tests rule out luck, not other explanations.
+* The number of customer groups and their names are judgment calls, and customers near a border could fit either group.
 
 ## 7. Executive Recommendations
 *(Add 3 data-backed actions in Sessions 17 to 18.)*
